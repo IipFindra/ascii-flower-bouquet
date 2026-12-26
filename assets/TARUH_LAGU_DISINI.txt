@@ -1,0 +1,15 @@
+========================================================
+  PANDUAN MENAMBAHKAN MUSIK LATAR (OPSIONAL)
+========================================================
+
+1. Siapkan file lagu favoritmu berformat .mp3 (misalnya: lagu romantis / instrumental).
+2. Ubah nama file tersebut menjadi: music.mp3
+3. Letakkan file music.mp3 di dalam folder ini:
+   ascii-flower-bouquet/assets/music.mp3
+4. Buka index.html, lalu klik tombol "Musik" (ikon nada) di pojok kanan atas
+   atau tekan huruf M di keyboard untuk memutar/mematikan musik.
+
+Catatan:
+- Tanpa file music.mp3 pun animasi tetap berjalan normal tanpa error.
+- Kamu juga bisa memilih file lagu langsung dari komputer lewat tombol "Musik"
+  tanpa harus mengganti namanya terlebih dahulu!

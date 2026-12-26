@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ASCII Flower Bouquet</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="viewport" id="viewport">
+    <!-- Kanvas 3D ASCII Buket Bunga -->
+    <div class="stage" id="stage">
+      <canvas id="bouquetCanvas" aria-label="Animasi 3D ASCII Buket Bunga Lily dan Mawar dengan Kupu-Kupu Biru"></canvas>
+      <div class="signature" id="signature"></div>
+    </div>
+
+    <!-- Panel Scrolling Kode di Bagian Bawah (ala video referensi) -->
+    <section class="code-panel" id="codePanel" aria-label="Panel kode sumber animasi">
+      <div class="code-fade-top"></div>
+      <div class="code-scroll" id="codeScroll"></div>
+      <div class="code-fade-bottom"></div>
+    </section>
+
+    <!-- Kontrol minimal: tersembunyi otomatis agar layar tetap bersih -->
+    <nav class="hud" id="hud" aria-label="Kontrol animasi">
+      <button type="button" id="btnReplay" title="Ulangi dari awal (Space)">Replay</button>
+      <button type="button" id="btnPause" title="Jeda / Lanjutkan (P)">Pause</button>
+      <button type="button" id="btnAutoZoom" title="Aktifkan/Matikan zoom otomatis (Z)">Auto Zoom</button>
+      <button type="button" id="btnCode" title="Tampilkan/Sembunyikan panel kode (C)">Kode</button>
+      <button type="button" id="btnMusic" title="Putar musik atau pilih MP3 (M)">Musik</button>
+      <button type="button" id="btnSave" title="Simpan gambar PNG (S)">PNG</button>
+      <button type="button" id="btnRatio" title="Ganti rasio layar (9:16 / 16:9)">9:16</button>
+    </nav>
+
+    <audio id="bgmAudio" src="assets/music.mp3" loop preload="none"></audio>
+    <input type="file" id="audioPicker" accept="audio/*" hidden />
+  </main>
+
+  <!-- Script berurutan (kompatibel baik via Live Server maupun buka langsung file://) -->
+  <script src="js/config.js"></script>
+  <script src="js/math.js"></script>
+  <script src="js/geometry.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/codePanel.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
